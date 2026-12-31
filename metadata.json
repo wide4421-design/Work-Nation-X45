@@ -1,0 +1,6 @@
+{
+  "name": "Work Nation X",
+  "description": "Global earning platform for completing simple tasks, referrals, digital e-books, team bonuses, and fast withdrawals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
